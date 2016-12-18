@@ -5,4 +5,4 @@ A more elaborate network graph:
 ![](https://github.com/instructorAlbert/example-code/blob/master/network2.png)
 
 A DIFF tool shows how two versions of the same file differ from each other.
-
+![](https://github.com/instructorAlbert/example-code/blob/master/diff-two-versions.png)
